@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Inner High Tech Shield -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="2.5"
+        android:pathData="M54,24 L82,40 L82,68 L54,84 L26,68 L26,40 Z" />
+    
+    <!-- Outer Glow Echo Shield -->
+    <path
+        android:fillColor="#1500F0FF"
+        android:strokeColor="#4400F0FF"
+        android:strokeWidth="1.0"
+        android:pathData="M54,20 L86,38 L86,70 L54,88 L22,70 L22,38 Z" />
+
+    <!-- Core GT Monogram Letters -->
+    <!-- Letter G (Left Segment) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M49,43 L37,43 L37,63 L49,63 L49,53 L43,53" />
+
+    <!-- Letter T (Right Segment) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M56,43 L70,43 M63,43 L63,63" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "GT-AI",
+  "description": "Futuristic AI EV operating system and assistant app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
